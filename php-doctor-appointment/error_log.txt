@@ -1,0 +1,55 @@
+[16-Mar-2025 05:14:00 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
+[16-Mar-2025 05:14:01 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
+[16-Mar-2025 05:14:51 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
+[16-Mar-2025 05:14:52 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
+[16-Mar-2025 05:14:52 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
+[16-Mar-2025 05:14:52 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
+[16-Mar-2025 05:14:52 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
+[16-Mar-2025 05:14:52 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
+[16-Mar-2025 05:14:52 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
+[16-Mar-2025 05:14:53 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
+[16-Mar-2025 05:14:53 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'profile_picture' in 'field list' in C:\xampp\htdocs\php-doctor-appointment\login.php:21
+Stack trace:
+#0 C:\xampp\htdocs\php-doctor-appointment\login.php(21): mysqli->prepare('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php-doctor-appointment\login.php on line 21
